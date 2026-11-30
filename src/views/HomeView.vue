@@ -1,9 +1,6 @@
-<script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
-</script>
-
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <section>
+    <h1>Uniweb</h1>
+    <p>Norwegian web hosting. Your website lives here, rent-free in our servers, and it never complains about the weather.</p>
+  </section>
 </template>
