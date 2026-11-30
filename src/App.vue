@@ -12,6 +12,7 @@ import logo from '@/assets/uniweb-logo.svg'
       <RouterLink to="/hosting">Hosting</RouterLink>
       <RouterLink to="/domains">Domains</RouterLink>
       <RouterLink to="/email">Email</RouterLink>
+      <RouterLink to="/push">Push</RouterLink>
     </nav>
     </header>
 

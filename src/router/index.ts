@@ -7,5 +7,6 @@ export default createRouter({
     { path: '/hosting', component: () => import('../views/HostingView.vue') },
     { path: '/domains', component: () => import('../views/DomainsView.vue') },
     { path: '/email', component: () => import('../views/EmailView.vue') },
+    { path: '/push', component: () => import('../views/PushView.vue') },
   ],
 })
